@@ -1,0 +1,58 @@
+## Pre-requisites
+
+* Wordpress 4.3.1 archive ([download here](https://wordpress.org/download/release-archive/))
+* Apache/MySQL/PHP
+* _[Optional]_ Linux with ImageMagick installed (used for some game entry thumbnails)
+* _[Optional]_ ACPu PHP module for in-memory caching.
+
+## Setting up the web server
+
+1. Clone the sources
+1. Configure Apache to serve the repository root
+1. Unzip the Wordpress files into the `compo/` folder
+1. Create your `ludumdare` MySQL database and credentials
+1. Run the Wordpress setup by browsing to `http://localhost/compo`
+1. Once Wordpress is up and running, open a terminal in your `compo/` folder and run:
+  * _Linux_: `mv wp-content wp-content.bak && ln . wp-content -s`
+  * _Windows_: `move wp-content wp-content.bak && mklink /J wp-content .`
+
+## Configuring the Wordpress site
+
+1. Browse to the Wordpress administration at http://localhost/compo/wp-admin
+1. In the **Appearance > Themes** menu, activate the Ludum Dare theme.
+1. In the **Plugins** menu, you'll see a lot of custom plugins. Enable them all, except for 'I like dare' & 'LDJam'.
+1. In the **Settings > General** menu, enable "Anyone can register" and set the new user default role to "Contributor".
+1. The plugin installation script is currently outdated. Complete it by executing the following code on your MySQL database:
+
+```
+alter table c2_entry add settings blob;
+alter table c2_entry add stamp datetime;
+```
+
+At this point you finally have a working Ludum Dare website! Except it looks like a plain old blog. Not fun.
+
+## Your first Ludum Dare event
+
+* Create a new page called `ludum-dare-42` and paste the following shortcode into it: `[compo2 state="active"]`.
+* Publish and view the page, you should now see the "Submit game" form :)
+
+To better understand how to manage an event, see [[Running a contest]].
+
+## [Optional] Customizing the pages and menus
+
+> Note: We're only going to tweak the side bar and add some bits and pieces of HTML, to better mirror the live website. None of it is required to run an actual Ludum Dare competition.
+
+* Create a new page called `status`. In text mode, paste the code from [[Sample status page]] into it. Publish it, and notice how it's automatically imported in the website header.
+* Let's have the sidebar match the website a bit. First, install the **Enhanced Text Widget** plugin. Then go to the **Appearance > Widgets** menu, and set up the widgets you need. The actual widgets from the live website go like this:
+  * Twidget
+  * Enhanced Text Widget, empty (for spacing)
+  * Enhanced Text Widget, with the search form (get the code at [[Sample search widget]])
+  * Enhanced Text Widget, with the big links (get the code at [[Sample links widget]])
+  * Enhanced Text Widget, empty (for spacing)
+  * Enhanced Text Widget, with the Twitter feed
+  * Steam Widget
+  * Enhanced Text Widget, empty (for spacing)
+  * Enhanced Text Widget, with the donations info _(CSS Classes = "thickbox")_
+  * Enhanced Text Widget, with the recent events list
+  * Enhanced Text Widget, with the latest keynote _(CSS Classes = "thickbox")_
+  * Enhanced Text Widget, with some technical stuff ("What is this?")
