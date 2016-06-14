@@ -15,14 +15,21 @@
 1. Once Wordpress is up and running, open a terminal in your `compo/` folder and run:
   * _Linux_: `mv wp-content wp-content.bak && ln . wp-content -s`
   * _Windows_: `move wp-content wp-content.bak && mklink /J wp-content .`
+1. Create a `compo2` folder under `compo/`.
 
-## Configuring the Wordpress site
+## Configuring the Wordpress site and other details
+
+We're not done yet, it's time to click around a little bit:
 
 1. Browse to the Wordpress administration at http://localhost/compo/wp-admin
-1. In the **Appearance > Themes** menu, activate the Ludum Dare theme.
-1. In the **Plugins** menu, you'll see a lot of custom plugins. Enable them all, except for 'I like dare' & 'LDJam'.
-1. In the **Settings > General** menu, enable "Anyone can register" and set the new user default role to "Contributor".
-1. The plugin installation script is currently outdated. Complete it by executing the following code on your MySQL database:
+1. In **Appearance > Themes**, activate the Ludum Dare theme.
+1. In **Plugins**, you'll see a lot of custom plugins. Enable everything except 'LDJam'.
+1. In **Settings > General**, enable "Anyone can register" and set the new user default role to "Contributor".
+1. In **Settings > Discussion**, uncheck "Email me whenever" checkboxes, plus "Before a comment appears > Comment author must have a previously approved comment".
+1. In **Settings > Permalinks**, choose the "Day and name" settings.
+1. In **Settings > I Like Dare**, uncheck "Automatic display > On all posts".
+1. Download the "http://ludumdare.com/_.png" file and put it at the root of your website (not `/compo`, `/`).
+1. Finally, the installation script for the main plugin is slightly outdated. Complete it by executing the following code on your MySQL database:
 
 ```
 alter table c2_entry add settings blob;

@@ -1,8 +1,16 @@
 This is sample code for the "status" page imported in the header.
 
+## How it works
+
+The page consists in a series of pre-made blocks for the header, toggled through the use of a "hidden" CSS class. Find the block you want and remove the "hidden" class to enable it, and it will appear.
+
+Countdowns are enabled thanks to the use of a "clock" CSS class, plus the "title" and "msg" attributes. The latter two hold respectively the date to countdown to, and the message to display when the countdown is over. So at no point you need to fiddle with PHP classes, all is done through HTML.
+
 > Notes:
 > * The header is updated by hand through the Wordpress administration, so this snippet is probably obsolete. Plus it references uploaded images, which are not in the sources.
-> * The countdown is managed by JavaScript code in `/compo/themes/ludum/header.php`).
+> * FYI the countdown is managed by JavaScript code in `/compo/themes/ludum/header.php`).
+
+## The code
 
 ```
 <div class="section toppad botpad round-bot">
