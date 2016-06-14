@@ -1,6 +1,6 @@
 ## Pre-requisites
 
-* Wordpress 4.3.1 archive ([download here](https://wordpress.org/download/release-archive/))
+* Wordpress 4.4.2 archive ([download here](https://wordpress.org/download/release-archive/))
 * Apache/MySQL/PHP
 * _[Optional]_ Linux with ImageMagick installed (used for some game entry thumbnails)
 * _[Optional]_ ACPu PHP module for in-memory caching.
