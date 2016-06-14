@@ -7,10 +7,10 @@ The page consists in a series of pre-made blocks for the header, toggled through
 Countdowns are enabled thanks to the use of a "clock" CSS class, plus the "title" and "msg" attributes. The latter two hold respectively the date to countdown to, and the message to display when the countdown is over. So at no point you need to fiddle with PHP classes, all is done through HTML.
 
 > Notes:
-> * The header is updated by hand through the Wordpress administration, so this snippet is probably obsolete. Plus it references uploaded images, which are not in the sources.
+> * The header is updated by hand through the Wordpress administration, so the snippet below is probably obsolete. Plus it references uploaded images, which are not in the sources.
 > * FYI the countdown is managed by JavaScript code in `/compo/themes/ludum/header.php`).
 
-## The code
+## The code (grabbed after the LD35 event)
 
 ```
 
