@@ -4,6 +4,7 @@
 * [[Setup]]
 * [[Running a contest]]
 * [[Compo2 shortcode documentation]]
+* [[Compo Vote shortcode documentation]]
 * [[Managing announcements]]
 * _Code samples_
   * [[Sample links widget]]

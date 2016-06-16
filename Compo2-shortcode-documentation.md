@@ -1,4 +1,4 @@
-Here's how the `[compo2]` shortcode works.
+The `[compo2]` shortcode is used to manage all events (main competitions, MiniLD, etc.). Here's how it works.
 
 ## Shortcode examples
 
