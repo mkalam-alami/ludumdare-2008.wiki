@@ -17,4 +17,4 @@ Very simple:
 * Just create a Wordpress page, write a message, and an insert the shortcode at the end of the post with the wanted list of available options, and the state set as "open".
 * When voting is over, switch the state to "closed". The results will be computed and cached the first time the results page is displayed.
 
-> Fun fact: you don't need to be an admin to use this, so everyone can create polls on his posts.
+> Fun fact: you don't need to be an admin to use this, everyone can create polls on posts.
