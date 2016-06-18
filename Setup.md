@@ -63,3 +63,16 @@ To better understand how to manage an event, see [[Running a contest]].
   * Enhanced Text Widget, with the recent events list
   * Enhanced Text Widget, with the latest keynote _(CSS Classes = "thickbox")_
   * Enhanced Text Widget, with some technical stuff ("What is this?")
+
+## Troubleshooting 
+
+### For some reason Git keeps showing Power.png/Power.svg as edited
+
+As explained [here](http://stackoverflow.com/a/2016426), problems arise when you're on a case insensitive file system (like on Windows) but try to checkout two files only differing in case through Git. On this repo two occurences of this:
+
+```
+compo/plugins/compo2/art/Power.png and compo/plugins/compo2/art/power.png
+compo/themes/ludum/ld2014/Power.svg and compo/themes/ludum/ld2014/power.svg
+```
+
+There's not much you can do unless submitting (from Linux) a fix to rename the files and their references.
