@@ -68,7 +68,7 @@ To better understand how to manage an event, see [[Running a contest]].
 
 ### For some reason Git keeps showing Power.png/Power.svg as edited
 
-As explained [here](http://stackoverflow.com/a/2016426), problems arise when you're on a case insensitive file system (like on Windows) but try to checkout two files only differing in case through Git. On this repo two occurences of this:
+As explained [here](http://stackoverflow.com/a/2016426), problems arise when you're on a case insensitive file system (like on Windows) but try to checkout files only differing in case. On this repo there's two occurrences of this:
 
 ```
 compo/plugins/compo2/art/Power.png and compo/plugins/compo2/art/power.png
