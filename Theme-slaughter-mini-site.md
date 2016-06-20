@@ -4,7 +4,7 @@ A theme slaughter mini-site is available in the "/theme" folder of this repo.
 
 ## Requirements
 
-* PHP with the APCu module enabled
+* PHP with (optional) the APCu module enabled
 * MySQL
 
 ## Set up
