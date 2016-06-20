@@ -29,8 +29,8 @@ A theme slaughter mini-site is available in the "/theme" folder of this repo.
 
 ## FAQ
 
-* Q: What does slaughter do?
-  * A: It's basically a triple downvote.
+* Q: What does slaughter do compared to a simple downvote?
+  * A: Slaughter is basically a triple downvote.
 * Q: My vote isn't accepted the second time?
   * A: A vote can only be accepted every 20s for a given theme.
 * Q: The stats are outdated
