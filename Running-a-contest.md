@@ -63,6 +63,8 @@ As an admin, you have access to various admin links that let you:
   * To promote (to the Author role) or quarantine the user
   * To publish or remove the post
 
+You can also add "?admin=1" to the end of the home page URL for instance, to access quick moderation links.
+
 ### Monitoring the compo progress
 
 As an admin, you can at any time access pages that users can't normally see, like the results pages.
