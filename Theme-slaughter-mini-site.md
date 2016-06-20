@@ -18,9 +18,16 @@ A theme slaughter mini-site is available in the "/theme" folder of this repo.
 * **Manually through any MySQL client**: Be careful, by default the theme IDs are set to over 888889, which are ignored.
 * **Using a list**: Pick any TXT file from the `theme/Results` folder, and use Regexps to turn them into INSERT commands.
 
-## How it works
+## Administration
 
-* A vote is accepted every 20s for a given theme.
-  * UP = +1, DOWN = -1, SLAUGHTER = -3.
+* 
 * ban.txt ban hold a list of IPs to ban, one IP per line
-* Stats are updated every 10 minutes (thanks to APCu caching)
+
+## FAQ
+
+* Q: What does slaughter do?
+  * A: It's basically a triple downvote.
+* Q: My vote isn't accepted the second time?
+  * A: A vote can only be accepted every 20s for a given theme.
+* Q: The stats are outdated
+  * Stats are only updated every 10 minutes, thanks to APCu caching
