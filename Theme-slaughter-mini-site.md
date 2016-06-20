@@ -30,4 +30,4 @@ A theme slaughter mini-site is available in the "/theme" folder of this repo.
 * Q: My vote isn't accepted the second time?
   * A: A vote can only be accepted every 20s for a given theme.
 * Q: The stats are outdated
-  * Stats are only updated every 10 minutes, thanks to APCu caching
+  * A: Stats are only updated every 10 minutes, thanks to APCu caching
