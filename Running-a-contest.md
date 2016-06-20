@@ -77,7 +77,7 @@ As an admin, you can at any time access pages that users can't normally see, lik
 
 ### I can't submit a game!
 
-Make sure user powering Apache can write in/create the `compo/compo2` folder used to store screenshots.
+Make sure the user powering Apache can write in/create the `compo/compo2` folder used to store screenshots.
 
 ### My `calc_*` params aren't taken in account!
 
