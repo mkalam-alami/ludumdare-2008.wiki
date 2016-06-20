@@ -24,7 +24,8 @@ A theme slaughter mini-site is available in the "/theme" folder of this repo.
 ## Administration
 
 * Browse `/theme/?shite` to view the slaughter results.
-* ban.txt ban hold a list of IPs to ban, one IP per line
+* Use `ban.txt` to store a list of IPs to ban, one IP per line.
+* Use `log.txt` to monitor slaughter progress and detect abuse.
 
 ## FAQ
 
