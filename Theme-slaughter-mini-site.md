@@ -15,8 +15,11 @@ A theme slaughter mini-site is available in the "/theme" folder of this repo.
 
 ## Filling the database with themes
 
-* **Manually through any MySQL client**: Be careful, by default the theme IDs are set to over 888889, which are ignored.
-* **Using a list**: Pick any TXT file from the `theme/Results` folder, and use Regexps to turn them into INSERT commands.
+* Manually through any MySQL client works fine for testing.
+* Using a list: Pick for instance any TXT file from the `theme/Results` folder, and use Regexps with your favorite editor to turn them into INSERT commands:
+  * Replace `"` with `\\"`
+  * Replace `^` with `INSERT INTO themes SET theme = "`
+  * Replace `$` with `";`
 
 ## Administration
 
