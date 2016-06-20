@@ -9,7 +9,7 @@
 * [Administration](#administration)
 * [Troubleshooting](#troubleshooting)
 
-## Theme voting
+## (Theme voting)
 
 Ludum Dare switched to the new website for theme voting. See [povrazor/dairybox](https://github.com/povrazor/dairybox) for setup instructions). Until there's some documentation for the theme mini-site, here's a few tips:
 * The sources for theme voting are in `public-theme`. With Dairybox, the URL is http://192.168.48.48:8082/
